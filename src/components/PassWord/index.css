@@ -1,0 +1,13 @@
+.pwd-bg {
+  border: 2px solid white;
+  padding: 10px;
+  display: flex;
+  margin: 10px;
+  font-size: 20px;
+}
+.initial {
+  padding: 20px;
+}
+button {
+  background-color: transparent;
+}

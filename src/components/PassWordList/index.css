@@ -1,0 +1,74 @@
+.passwordmanager-bg {
+  background-color: #9ba9eb;
+  background-size: cover;
+  padding: 20px;
+  font-family: 'Roboto';
+}
+.form-container-bg {
+  background-color: #5763a5;
+  height: 41%;
+  width: 70%;
+  border-radius: 10px;
+  padding: 30px;
+  color: white;
+  margin: auto;
+}
+.form-bg {
+  background-color: #454f84;
+  color: #f8fafc;
+  width: 50%;
+  padding: 20px;
+  border-radius: 10px;
+}
+.input-container {
+  padding: 10px;
+  width: auto;
+  background-color: #f8fafc;
+  display: inline;
+}
+input {
+  border-width: 0px;
+  font-size: 15px;
+}
+.span-style {
+  border-width: 2px solid white;
+  border-radius: 10px;
+  width: 50px;
+  height: 50px;
+}
+.passwords-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0;
+  padding: 0;
+}
+.search-container {
+  background-color: #f8fafc;
+  height: 50px;
+  width: 300px;
+}
+.search-box {
+  height: 30px;
+}
+.password-container-bg {
+  background-color: #5763a5;
+  height: 45%;
+  width: 70%;
+  border-radius: 10px;
+  padding: 30px;
+  color: white;
+  margin: auto;
+}
+.show-pwd {
+  font-size: 20px;
+  margin-left: 550px;
+}
+.ul-styling {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.img-styling {
+  text-align: center;
+}
